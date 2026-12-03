@@ -20,7 +20,7 @@ This project is designed to bypass the limitations of ISP-provided routers (wher
 *   A free [Tailscale](https://tailscale.com/) account.
 *   Native Tailscale client installed on the host:
     ```bash
-    curl -fsSL [https://tailscale.com/install.sh](https://tailscale.com/install.sh) | sh
+    curl -fsSL https://tailscale.com/install.sh | sh
     ```
 
 ---
